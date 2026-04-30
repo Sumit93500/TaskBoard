@@ -1,16 +1,95 @@
-# React + Vite
+# 🗂️ TaskBoard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TaskBoard is a modern and responsive **To-Do application** built using React. It helps users efficiently manage daily tasks with a clean UI and smooth user experience. The project focuses on **React Hooks**, component-based architecture, and dynamic state management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* ➕ Add new tasks
+* ✅ Mark tasks as completed
+* ❌ Delete tasks
+* ✏️ Edit/update tasks (if implemented)
+* ⚡ Real-time UI updates using React Hooks
+* 📱 Responsive and user-friendly interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* JavaScript (ES6+)
+* HTML5 & CSS3
+* React Hooks (useState, useEffect)
+
+---
+
+## 📌 Key Concepts Covered
+
+* ✅ React Hooks (useState, useEffect)
+* ✅ Component-based architecture
+* ✅ State management
+* ✅ Event handling
+* ✅ Dynamic rendering
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+
+```bash id="pyvzyl"
+git clone https://github.com/Sumit93500/TaskBoard.git
+```
+
+2. Navigate to the project folder
+
+```bash id="z9tljt"
+cd TaskBoard
+```
+
+3. Install dependencies
+
+```bash id="5m0okb"
+npm install
+```
+
+4. Start the development server
+
+```bash id="hwx83n"
+npm start
+```
+
+---
+
+## 🎯 Project Objective
+
+This project was built to strengthen understanding of:
+
+* React Hooks and state management
+* Building interactive UI components
+* Handling user input and events
+
+---
+
+## 🚀 Future Improvements
+
+* 🗂️ Add task categories
+* 📅 Add due dates
+* 💾 Local storage / database integration
+* 🌙 Dark mode
+* 🔍 Search & filter tasks
+
+---
+
+## 🙌 Author
+
+**Sumit Yadav**
+
+* GitHub: https://github.com/Sumit93500
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
